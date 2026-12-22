@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+out/
+out2/
+dist/
+build/
+*.tar.gz
+transcripts*.tar.gz
